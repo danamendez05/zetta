@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css"> 
+    <script src="https://kit.fontawesome.com/b8a5132679.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/2193d055c9.js" crossorigin="anonymous"></script>
+    <script src="https://www.google.com/maps/d/edit?mid=1ijozeeJXVjYRe1ms2jYUfrDXGb0qVFI&usp=sharing"></script>
+</head>
+<body>
+    <!--<iframe src="https://www.google.com/maps/d/embed?mid=1ijozeeJXVjYRe1ms2jYUfrDXGb0qVFI&ehbc=2E312F" width="640" height="480">
+
+    </iframe>-->
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>ZETTA</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                
+    
+                <li><a href="#planes">Planes WIFI/Tarifas</a></li>
+                <li><a href="#cobertura">Cobertura</a></li>
+                <li><a href="#servicio">Servicios Adicionales</a></li>
+                <li><a href="#contratar">Contratar</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>WIFI QUE LLEGA A CADA RINCÓN DE TU CASA</h2>
+            <p>¡Bienvenidos!</p>
+            <a href="#planes" class="btn">Ver planes</a>
+        </div>
+    </section>
+    
+    <section id="planes" class="planes-section">
+        <h2>Nuestros Planes de Fibra Óptica</h2>
+        
+        <div class="planes-grid">
+            
+            <div class="planes-item">
+                <img src="img/router.jpg" alt="Hogar" width="400" height="250">
+                <h3>Plan Hogar</h3>
+                <p class="velocidad"><span class="contador-animado" data-valor="50">0</span> <span>Mbps</span></p>
+                <div class="gris">
+                <p>
+                    Conectividad que fluye <br>
+                     al ritmo de tu hogar
+                </p>
+            </div>
+                <div class="precio">25$/mes</div>
+            </div>
+    
+            <div class="planes-item destacado">
+                <img src="img/juego.jpg" alt="Gamer" width="400" height="250">
+                <h3>Gamer & Streaming</h3>
+                <p class="velocidad"><span class="contador-animado" data-valor="200">0</span> <span>Mbps</span></p>
+                <div class="gris">
+                <p>
+                    Tus reflejos no tienen espera. <br>
+                    Juega en tiempo real
+                </p>
+            </div>
+                <div class="precio">40$/mes</div>
+            </div>
+    
+            <div class="planes-item">
+                <img src="img/dispositivos.webp" alt="Business" width="400" height="250">
+                <h3>Ultra Fibra</h3>
+                <p class="velocidad"><span class="contador-animado" data-valor="600">0</span> <span>Mbps</span></p>
+                <div class="gris">
+                <p>
+                    La velocidad del mañana, <br>
+                    disponible hoy.
+                </p>
+            </div>
+                <div class="precio">70$/mes</div>
+            </div>
+    
+        </div>
+    </section>
+        <section id="cobertura" class="hero">
+            <div class="hero-content">
+                <h2>Áreas con Servicio Disponible</h2>
+                <iframe src="https://www.google.com/maps/d/embed?mid=1ijozeeJXVjYRe1ms2jYUfrDXGb0qVFI&ehbc=2E312F" width="800" height="480">
+
+                </iframe>
+                <a href="#cobertura" ></a>
+            </div>
+        </section>
+    
+    <section id="servicio" class="servicio-section">
+        <div class="servicio-card">
+          <i class="icon">🏠</i>
+          <h3>Asistencia en Casa</h3>
+          <p>Configuración experta de todos tus dispositivos domésticos.</p>
+        </div>
+        
+        <div class="servicio-card">
+          <i class="icon">⚡</i>
+          <h3>Soporte Prioritario 24/7</h3>
+          <p>Atención prioritaria y resolución de fallas en tiempo récord.</p>
+        </div>
+        
+        <div class="servicio-card">
+          <i class="icon">🛠️</i>
+          <h3>Mantenimiento Preventivo</h3>
+          <p>Evita fallas antes de que ocurran.</p>
+        </div>
+      </section>
+      <section id="contratar" class="contratar-section">
+        <h2 class="titulo-contratar">Contrata tu Plan</h2>
+        
+        <form action="" class="contratar-form" id="formularioZetta">
+            <input type="text" id="nombre" placeholder="Nombre Completo" 
+                   onkeypress="return soloLetras(event)" required>
+            
+            <input type="email" id="email" placeholder="Email" required>
+            
+            <input type="tel" id="telefono" placeholder="Teléfono" maxlength="11"
+                   onkeypress="return soloNumeros(event)" required>
+            
+            <button type="submit" class="btn">Contratar</button>
+        </form>
+    </section>
+    <section id="contacto" class="contacto-section">
+        <h2>&nbsp;&nbsp;Contacto</h2>
+        <div class="contacto-info">
+            <div class="info-item">
+                <a href="https://www.google.com/maps/search/?api=1&query=Torre+Sindoni+Maracay+Aragua" target="_blank" style="text-decoration: none; color: inherit;">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Av. Casanova Godoy, Torre <br>
+                       Empresarial Sindoni, Piso 12, <br>
+                       Oficina 12-B. Maracay.
+                    </p>
+                </a>
+            </div>
+            <div>
+                <i class="fas fa-phone"></i>
+                <p>+58 422 0205695</p>
+                   +58 412 8714292 <br>
+                   +58 414 0866449
+            </div>
+            <div>
+                <i class="fas fa-envelope"></i>
+                <p>contacto@zetta.com.ve</p>
+                info@zettafiber.com
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-zetta">
+        <div class="footer-content">
+          <p>&copy; 2026 <strong>Zetta Fibra Óptica, C.A.</strong></p>
+          <p class="rif">RIF: J-50123456-7</p>
+          <p>Maracay, Estado Aragua, Venezuela. Todos los derechos reservados.</p>
+        </div>
+      </footer>
+      <script>
+        // Guardamos los intervalos activos para poder limpiarlos si se hace clic de nuevo
+        let intervalosActivos = [];
+    
+        const animarTodosLosContadores = () => {
+            // 1. Limpiar intervalos anteriores para evitar errores visuales
+            intervalosActivos.forEach(intervalo => clearInterval(intervalo));
+            intervalosActivos = [];
+    
+            const contadores = document.querySelectorAll('.contador-animado');
+            const duracion = 1500; // 1.5 segundos
+    
+            contadores.forEach(contador => {
+                const fin = parseInt(contador.getAttribute('data-valor'));
+                let inicio = 0;
+                const paso = fin / (duracion / 16);
+    
+                // Reiniciamos el número a 0 inmediatamente al hacer clic
+                contador.innerText = "0";
+    
+                const animar = () => {
+                    inicio += paso;
+                    if (inicio < fin) {
+                        contador.innerText = Math.ceil(inicio);
+                        requestAnimationFrame(animar);
+                    } else {
+                        contador.innerText = fin;
+                    }
+                };
+                
+                // Un pequeño delay para que el ojo vea el "0" antes de subir
+                setTimeout(animar, 50); 
+            });
+        };
+    
+        // 1. Ejecutar al cargar la página
+        document.addEventListener("DOMContentLoaded", animarTodosLosContadores);
+    
+        // 2. Ejecutar para CUALQUIER enlace que vaya a #planes (Menú y Botón Hero)
+        // Esto busca el <a href="#planes"> del menú Y el del Hero automáticamente
+        const linksAFechPlanes = document.querySelectorAll('a[href="#planes"]');
+        
+        linksAFechPlanes.forEach(link => {
+            link.addEventListener('click', (e) => {
+                // Esperamos un poco a que el scroll llegue a la sección para iniciar
+                setTimeout(animarTodosLosContadores, 400); 
+            });
+        });
+    </script>
+    <script>
+        // Bloquear números y símbolos en el Nombre
+        function soloLetras(e) {
+            let key = e.keyCode || e.which;
+            let tecla = String.fromCharCode(key).toLowerCase();
+            let letras = " abcdefghijklmnñopqrstuvwxyzáéíóú";
+            
+            if (letras.indexOf(tecla) == -1) {
+                return false; // No deja escribir el carácter
+            }
+        }
+    
+        // Bloquear letras en el Teléfono
+        function soloNumeros(e) {
+            let key = e.keyCode || e.which;
+            let tecla = String.fromCharCode(key);
+            let numeros = "0123456789";
+            
+            if (numeros.indexOf(tecla) == -1) {
+                return false; // No deja escribir el carácter
+            }
+        }
+    
+        // Validación extra al intentar enviar el formulario
+        document.getElementById('formularioZetta').addEventListener('submit', function(e) {
+            let tel = document.getElementById('telefono').value;
+            
+            if (tel.length < 10) {
+                alert("Por favor, ingresa un número de teléfono válido (mínimo 10 dígitos)");
+                e.preventDefault(); // Detiene el envío
+            } else {
+                alert("¡Solicitud enviada con éxito! Pronto nos contactaremos contigo.");
+            }
+        });
+    </script>
+</body>
+</html>
